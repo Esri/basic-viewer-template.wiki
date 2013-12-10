@@ -6,7 +6,7 @@
 5. Open the **javascript/layout.js ** file in your favorite text editor. 
 6. Load the Locate button module by adding **dojo.require("esri.dijit.LocateButton") **after the existing require statements at the top of the **layout.js** file. 
 7. Search **layout.js** for the **initUI** function and add the following code to this function. This code creates a new Locate button widget and associates it with the map. 
-    '''
+    '''JavaScript
     var locateButton = new esri.dijit.LocateButton({
         map: map
     },"locateDiv");
