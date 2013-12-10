@@ -1,8 +1,6 @@
 1. Download the template and host it locally on your web server. 
 2. Open the images folder and copy one of the existing named color folders (blue, purple, green etc) to a new folder. Name this folder with your new color scheme. In this example the new theme is named calcite. 
-
 ![Explorer](https://dl.dropboxusercontent.com/u/24627279/screenshots/Screen%20Shot%202013-12-10%20at%2012.55.33%20PM.png)
-
 3. Open each of the images in the new folder in an image editor like PhotoShop or Gimp and modify the image to fit your new color scheme. 
 4. In the css folder copy one of the existing named color css files to a new file and give it the name of your new color scheme. 
 ![New css file](https://dl.dropboxusercontent.com/u/24627279/screenshots/Screen%20Shot%202013-12-10%20at%2012.57.15%20PM.png)
