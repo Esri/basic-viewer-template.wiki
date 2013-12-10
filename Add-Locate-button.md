@@ -17,7 +17,7 @@
 ```
 
 8. Save the **layout.js** file. 
-9. Open the **css/layout.css **file in your favorite text editor. 
+9. Open the **css/layout.css** file in your favorite text editor. 
 10. Add a new style to the file that is used to position the new Locate button on the map. This css will position the button below the existing zoom slider on the map. 
 ```JavaScript
     #locateDiv{
