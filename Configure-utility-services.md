@@ -6,7 +6,7 @@ printTask:{
 }
 Note: If a custom print service is not configured, the application uses the ArcGIS.com default print service.
 
-*  Specify a custom geometry service.  In commonConfig.js, replace the URL value in quotes for the geometry property with your custom print service. For example:
+*  Specify a custom geometry service.  In commonConfig.js, replace the URL value in quotes for the geometry property with your custom geometry service. For example:
 geometry:{
  url: location + protocol + "//MyServer/../rest/services/Geometry/GeometryServer"
 }
