@@ -12,7 +12,7 @@ geometry:{
 }
 Note: If a custom geometry service is not configured, the application uses the ArcGIS.com default geometry service.
 
-* Specify a custom geocode service. In commonConfig.js, replace the URL value in quotes for the geocode property with your custom print service. For example:
+* Specify a custom geocode service. In commonConfig.js, replace the URL value in quotes for the geocode property with your custom geocode service. For example:
 geocode:{
  url: location + protocol + "//MyServer/../rest/services/World/GeocodeServer"
 }
