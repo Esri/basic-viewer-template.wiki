@@ -10,7 +10,7 @@ The Print service and Geocode service(s) can be configured via ArcGIS organizati
 
 The utility services can also be configured by editing the helper services section of commonConfig.js file and setting the queryForOrg property equal to false.  This will allow your applications to utilize different custom services than those configured in your org settings.
 
-If you specify custom settings in commonConfig you need to also set the queryForOrg option to false in the defaults.js file. Setting queryForOrg to false prevents the template from making a query to your organization to get your organizations default services. 
+If you specify custom settings in commonConfig you need to also set the queryForOrg option to false in the commonConfig file. Setting queryForOrg to false prevents the template from making a query to your organization to get your organizations default services. 
 
 *  Specify a custom print service. In commonConfig.js, replace the URL value in quotes for the printTask property with your custom print service. For example: printTask:{url: location + protocol + "//MyServer/../rest/services/Utilities/PrintingTools/GPServer/Export%20Web%20Map%20Task"}  Note: If a custom print service is not configured, the application uses the ArcGIS.com default print service.
 
