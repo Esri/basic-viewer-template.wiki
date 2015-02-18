@@ -17,7 +17,9 @@ If you specify custom settings in commonConfig you need to also set the queryFor
 *  Specify a custom geometry service.  In commonConfig.js, replace the URL value in quotes for
  the geometry property with your custom geometry service. For example:geometry:{url: location + protocol + "//MyServer/../rest/services/Geometry/GeometryServer"}  Note: If a custom geometry service is not configured, the application uses the ArcGIS.com default geometry service.
 
-* Specify a custom geocode service. In commonConfig.js, replace the URL value in quotes for the geocode property with your custom geocode service. For example: geocode:{url: location + protocol + "//MyServer/../rest/services/World/GeocodeServer"}  Note: If a custom geocode service is not configured, the application uses the ArcGIS.com World geocode service by default.
+* Specify a custom geocode service. In commonConfig.js, replace the URL value in quotes for the geocode property with your custom geocode service and add an entry to indicate what singleLineAttribute parameter your service expects. For example: geocode:{url: location + protocol + "//MyServer/../rest/services/World/GeocodeServer", singleLineFieldName: "SingleLine"}  
+
+Note: If a custom geocode service is not configured, the application uses the ArcGIS.com World geocode service by default.
 
 * Multiple locators can be configured via an array within the application.  For example: 
 geocode: [{url: location.protocol + "//geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer"},
